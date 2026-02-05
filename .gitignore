@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+.DS_Store
+
+# Environment variables
+.env
+
+# # Database
+*.db
+*.db-journal
+
+# # IDE
+# .vscode/
+# .idea/
+
+# Jupyter
+.ipynb_checkpoints/
